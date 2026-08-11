@@ -21,7 +21,7 @@
       
       
       <link rel="icon" href="../assets/images/favicon.png">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.6">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.7">
     
     
       
@@ -29,7 +29,7 @@
       
     
     
-      <link rel="stylesheet" href="../assets/stylesheets/main.484c7ddc.min.css">
+      <link rel="stylesheet" href="../assets/stylesheets/main.ec1eaa64.min.css">
       
         
         <link rel="stylesheet" href="../assets/stylesheets/palette.ab4e12ef.min.css">
@@ -367,10 +367,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#parsed-notices" class="md-nav__link">
+  <a href="#model-to-dictionary" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Parsed Notices
+        Model to dictionary
       
     </span>
   </a>
@@ -649,10 +649,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#parsed-notices" class="md-nav__link">
+  <a href="#model-to-dictionary" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Parsed Notices
+        Model to dictionary
       
     </span>
   </a>
@@ -680,9 +680,9 @@
 <h2 id="live-kafka-messages">Live Kafka Messages<a class="headerlink" href="#live-kafka-messages" title="Permanent link">&para;</a></h2>
 <p>Use <code>parse</code> when you consume messages from GCN Kafka. The message object must
 provide <code>topic()</code> and <code>value()</code> methods.</p>
-<div class="language-python highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="kn">from</span><span class="w"> </span><span class="nn">gcn_parser</span><span class="w"> </span><span class="kn">import</span> <span class="n">ParseError</span>
-</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a><span class="kn">from</span><span class="w"> </span><span class="nn">gcn_parser</span><span class="w"> </span><span class="kn">import</span> <span class="n">UnsupportedTopicError</span>
-</span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a><span class="kn">from</span><span class="w"> </span><span class="nn">gcn_parser</span><span class="w"> </span><span class="kn">import</span> <span class="n">parse</span>
+<div class="language-python highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="kn">from</span><span class="w"> </span><span class="nn">gcn_notice_parser</span><span class="w"> </span><span class="kn">import</span> <span class="n">ParseError</span>
+</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a><span class="kn">from</span><span class="w"> </span><span class="nn">gcn_notice_parser</span><span class="w"> </span><span class="kn">import</span> <span class="n">UnsupportedTopicError</span>
+</span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a><span class="kn">from</span><span class="w"> </span><span class="nn">gcn_notice_parser</span><span class="w"> </span><span class="kn">import</span> <span class="n">parse</span>
 </span><span id="__span-0-4"><a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a>
 </span><span id="__span-0-5"><a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a><span class="k">for</span> <span class="n">message</span> <span class="ow">in</span> <span class="n">consumer</span><span class="o">.</span><span class="n">consume</span><span class="p">(</span><span class="n">timeout</span><span class="o">=</span><span class="mi">1</span><span class="p">):</span>
 </span><span id="__span-0-6"><a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a>    <span class="k">if</span> <span class="n">message</span><span class="o">.</span><span class="n">error</span><span class="p">():</span>
@@ -703,12 +703,12 @@ provide <code>topic()</code> and <code>value()</code> methods.</p>
 the notice payload as bytes. You can use the method <code>read_bytes()</code> of <code>pathlib.Path</code>
 for reading a file as bytes.</p>
 <div class="language-python highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a><span class="kn">from</span><span class="w"> </span><span class="nn">pathlib</span><span class="w"> </span><span class="kn">import</span> <span class="n">Path</span>
-</span><span id="__span-1-2"><a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a><span class="kn">from</span><span class="w"> </span><span class="nn">gcn_parser.fermi</span><span class="w"> </span><span class="kn">import</span> <span class="n">parse_fermi_gbm_fin_pos</span>
+</span><span id="__span-1-2"><a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a><span class="kn">from</span><span class="w"> </span><span class="nn">gcn_notice_parser.fermi</span><span class="w"> </span><span class="kn">import</span> <span class="n">parse_fermi_gbm_fin_pos</span>
 </span><span id="__span-1-3"><a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a>
 </span><span id="__span-1-4"><a id="__codelineno-1-4" name="__codelineno-1-4" href="#__codelineno-1-4"></a><span class="c1"># parse a notice on file by first converting it to bytes</span>
 </span><span id="__span-1-5"><a id="__codelineno-1-5" name="__codelineno-1-5" href="#__codelineno-1-5"></a><span class="n">notice</span> <span class="o">=</span> <span class="n">parse_fermi_gbm_fin_pos</span><span class="p">(</span><span class="n">Path</span><span class="p">(</span><span class="s2">&quot;fermi_gbm_fin_pos.xml&quot;</span><span class="p">)</span><span class="o">.</span><span class="n">read_bytes</span><span class="p">())</span>
 </span></code></pre></div>
-<div class="language-python highlight"><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a><span class="kn">from</span><span class="w"> </span><span class="nn">gcn_parser.fermi</span><span class="w"> </span><span class="kn">import</span> <span class="n">parse_fermi_gbm_fin_pos</span>
+<div class="language-python highlight"><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a><span class="kn">from</span><span class="w"> </span><span class="nn">gcn_notice_parser.fermi</span><span class="w"> </span><span class="kn">import</span> <span class="n">parse_fermi_gbm_fin_pos</span>
 </span><span id="__span-2-2"><a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a>
 </span><span id="__span-2-3"><a id="__codelineno-2-3" name="__codelineno-2-3" href="#__codelineno-2-3"></a><span class="c1"># parse a Kafka message payload</span>
 </span><span id="__span-2-4"><a id="__codelineno-2-4" name="__codelineno-2-4" href="#__codelineno-2-4"></a><span class="n">notice</span> <span class="o">=</span> <span class="n">parse_fermi_gbm_fin_pos</span><span class="p">(</span><span class="n">message</span><span class="o">.</span><span class="n">value</span><span class="p">())</span>
@@ -716,22 +716,22 @@ for reading a file as bytes.</p>
 <h2 id="topics">Topics<a class="headerlink" href="#topics" title="Permanent link">&para;</a></h2>
 <p>Use <code>supported_topics()</code> to subscribe to every topic currently supported by
 <code>gcn-notice-parser</code>, or to check a list of supported topics.</p>
-<div class="language-python highlight"><pre><span></span><code><span id="__span-3-1"><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a><span class="kn">from</span><span class="w"> </span><span class="nn">gcn_parser</span><span class="w"> </span><span class="kn">import</span> <span class="n">supported_topics</span>
+<div class="language-python highlight"><pre><span></span><code><span id="__span-3-1"><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a><span class="kn">from</span><span class="w"> </span><span class="nn">gcn_notice_parser</span><span class="w"> </span><span class="kn">import</span> <span class="n">supported_topics</span>
 </span><span id="__span-3-2"><a id="__codelineno-3-2" name="__codelineno-3-2" href="#__codelineno-3-2"></a>
 </span><span id="__span-3-3"><a id="__codelineno-3-3" name="__codelineno-3-3" href="#__codelineno-3-3"></a><span class="n">consumer</span><span class="o">.</span><span class="n">subscribe</span><span class="p">(</span><span class="n">supported_topics</span><span class="p">())</span>
 </span></code></pre></div>
 <p>Use <code>Topic</code> when you want to subscribe to a specific set of topics.</p>
-<div class="language-python highlight"><pre><span></span><code><span id="__span-4-1"><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a><span class="kn">from</span><span class="w"> </span><span class="nn">gcn_parser</span><span class="w"> </span><span class="kn">import</span> <span class="n">Topic</span>
+<div class="language-python highlight"><pre><span></span><code><span id="__span-4-1"><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a><span class="kn">from</span><span class="w"> </span><span class="nn">gcn_notice_parser</span><span class="w"> </span><span class="kn">import</span> <span class="n">Topic</span>
 </span><span id="__span-4-2"><a id="__codelineno-4-2" name="__codelineno-4-2" href="#__codelineno-4-2"></a>
 </span><span id="__span-4-3"><a id="__codelineno-4-3" name="__codelineno-4-3" href="#__codelineno-4-3"></a><span class="n">consumer</span><span class="o">.</span><span class="n">subscribe</span><span class="p">([</span><span class="n">Topic</span><span class="o">.</span><span class="n">FERMI_GBM_FIN_POS</span><span class="p">,</span> <span class="n">Topic</span><span class="o">.</span><span class="n">FERMI_GBM_GND_POS</span><span class="p">])</span>
 </span></code></pre></div>
 <h2 id="errors">Errors<a class="headerlink" href="#errors" title="Permanent link">&para;</a></h2>
 <p>Catch <code>ParseError</code> around live consumers and continue processing later
 messages. More specific exceptions are available when you need them.</p>
-<div class="language-python highlight"><pre><span></span><code><span id="__span-5-1"><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a><span class="kn">from</span><span class="w"> </span><span class="nn">gcn_parser</span><span class="w"> </span><span class="kn">import</span> <span class="n">FieldParseError</span>
-</span><span id="__span-5-2"><a id="__codelineno-5-2" name="__codelineno-5-2" href="#__codelineno-5-2"></a><span class="kn">from</span><span class="w"> </span><span class="nn">gcn_parser</span><span class="w"> </span><span class="kn">import</span> <span class="n">ParseError</span>
-</span><span id="__span-5-3"><a id="__codelineno-5-3" name="__codelineno-5-3" href="#__codelineno-5-3"></a><span class="kn">from</span><span class="w"> </span><span class="nn">gcn_parser</span><span class="w"> </span><span class="kn">import</span> <span class="n">UnsupportedTopicError</span>
-</span><span id="__span-5-4"><a id="__codelineno-5-4" name="__codelineno-5-4" href="#__codelineno-5-4"></a><span class="kn">from</span><span class="w"> </span><span class="nn">gcn_parser</span><span class="w"> </span><span class="kn">import</span> <span class="n">parse</span>
+<div class="language-python highlight"><pre><span></span><code><span id="__span-5-1"><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a><span class="kn">from</span><span class="w"> </span><span class="nn">gcn_notice_parser</span><span class="w"> </span><span class="kn">import</span> <span class="n">FieldParseError</span>
+</span><span id="__span-5-2"><a id="__codelineno-5-2" name="__codelineno-5-2" href="#__codelineno-5-2"></a><span class="kn">from</span><span class="w"> </span><span class="nn">gcn_notice_parser</span><span class="w"> </span><span class="kn">import</span> <span class="n">ParseError</span>
+</span><span id="__span-5-3"><a id="__codelineno-5-3" name="__codelineno-5-3" href="#__codelineno-5-3"></a><span class="kn">from</span><span class="w"> </span><span class="nn">gcn_notice_parser</span><span class="w"> </span><span class="kn">import</span> <span class="n">UnsupportedTopicError</span>
+</span><span id="__span-5-4"><a id="__codelineno-5-4" name="__codelineno-5-4" href="#__codelineno-5-4"></a><span class="kn">from</span><span class="w"> </span><span class="nn">gcn_notice_parser</span><span class="w"> </span><span class="kn">import</span> <span class="n">parse</span>
 </span><span id="__span-5-5"><a id="__codelineno-5-5" name="__codelineno-5-5" href="#__codelineno-5-5"></a>
 </span><span id="__span-5-6"><a id="__codelineno-5-6" name="__codelineno-5-6" href="#__codelineno-5-6"></a><span class="k">try</span><span class="p">:</span>
 </span><span id="__span-5-7"><a id="__codelineno-5-7" name="__codelineno-5-7" href="#__codelineno-5-7"></a>    <span class="n">notice</span> <span class="o">=</span> <span class="n">parse</span><span class="p">(</span><span class="n">message</span><span class="p">)</span>
@@ -742,14 +742,14 @@ messages. More specific exceptions are available when you need them.</p>
 </span><span id="__span-5-12"><a id="__codelineno-5-12" name="__codelineno-5-12" href="#__codelineno-5-12"></a><span class="k">except</span> <span class="n">ParseError</span> <span class="k">as</span> <span class="n">exc</span><span class="p">:</span>
 </span><span id="__span-5-13"><a id="__codelineno-5-13" name="__codelineno-5-13" href="#__codelineno-5-13"></a>    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Malformed notice payload: </span><span class="si">{</span><span class="n">exc</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
 </span></code></pre></div>
-<h2 id="parsed-notices">Parsed Notices<a class="headerlink" href="#parsed-notices" title="Permanent link">&para;</a></h2>
+<h2 id="model-to-dictionary">Model to dictionary<a class="headerlink" href="#model-to-dictionary" title="Permanent link">&para;</a></h2>
 <p>Parsed notices are Pydantic models. Access fields directly or serialize the
 model when you need a plain dict or JSON representation.</p>
 <div class="language-python highlight"><pre><span></span><code><span id="__span-6-1"><a id="__codelineno-6-1" name="__codelineno-6-1" href="#__codelineno-6-1"></a><span class="nb">print</span><span class="p">(</span><span class="n">notice</span><span class="o">.</span><span class="n">ra</span><span class="p">)</span>
 </span><span id="__span-6-2"><a id="__codelineno-6-2" name="__codelineno-6-2" href="#__codelineno-6-2"></a><span class="nb">print</span><span class="p">(</span><span class="n">notice</span><span class="o">.</span><span class="n">dec</span><span class="p">)</span>
 </span><span id="__span-6-3"><a id="__codelineno-6-3" name="__codelineno-6-3" href="#__codelineno-6-3"></a>
-</span><span id="__span-6-4"><a id="__codelineno-6-4" name="__codelineno-6-4" href="#__codelineno-6-4"></a><span class="n">payload</span> <span class="o">=</span> <span class="n">notice</span><span class="o">.</span><span class="n">model_dump</span><span class="p">()</span>
-</span><span id="__span-6-5"><a id="__codelineno-6-5" name="__codelineno-6-5" href="#__codelineno-6-5"></a><span class="n">json_payload</span> <span class="o">=</span> <span class="n">notice</span><span class="o">.</span><span class="n">model_dump_json</span><span class="p">()</span>
+</span><span id="__span-6-4"><a id="__codelineno-6-4" name="__codelineno-6-4" href="#__codelineno-6-4"></a><span class="n">payload</span><span class="p">:</span> <span class="nb">dict</span> <span class="o">=</span> <span class="n">notice</span><span class="o">.</span><span class="n">model_dump</span><span class="p">()</span>
+</span><span id="__span-6-5"><a id="__codelineno-6-5" name="__codelineno-6-5" href="#__codelineno-6-5"></a><span class="n">json_payload</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="n">notice</span><span class="o">.</span><span class="n">model_dump_json</span><span class="p">()</span>
 </span></code></pre></div>
 
 
@@ -831,7 +831,7 @@ model when you need a plain dict or JSON representation.</p>
       <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": [], "search": "../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
     
     
-      <script src="../assets/javascripts/bundle.79ae519e.min.js"></script>
+      <script src="../assets/javascripts/bundle.d7400e89.min.js"></script>
       
     
   </body>
