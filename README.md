@@ -4,6 +4,8 @@
 
 ## Installation
 
+The package is on [PyPI](https://pypi.org/project/gcn-notice-parser/), you can install it with:
+
 ```shell
 pip install gcn-notice-parser
 ```
