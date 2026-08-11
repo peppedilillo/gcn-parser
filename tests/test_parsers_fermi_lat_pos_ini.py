@@ -4,8 +4,8 @@ from xml.etree import ElementTree
 
 import pytest
 
-from gcn_parser.fermi.fermi_lat_pos_ini import FermiLATPosIni
-from gcn_parser.fermi.fermi_lat_pos_ini import parse_fermi_lat_pos_ini
+from gcn_notice_parser.fermi.fermi_lat_pos_ini import FermiLATPosIni
+from gcn_notice_parser.fermi.fermi_lat_pos_ini import parse_fermi_lat_pos_ini
 from tests._datetime import assert_datetime_fields_timezone_aware
 from tests._datetime import utcify_datetimes
 

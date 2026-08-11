@@ -4,8 +4,8 @@ from pathlib import Path
 
 import pytest
 
-from gcn_parser.ep import EinsteinProbeWXT
-from gcn_parser.ep import parse_einstein_probe_wxt
+from gcn_notice_parser.ep import EinsteinProbeWXT
+from gcn_notice_parser.ep import parse_einstein_probe_wxt
 from tests._datetime import assert_datetime_fields_timezone_aware
 
 FIXTURES = Path("tests/fixtures/ep/alert")

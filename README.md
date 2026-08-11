@@ -21,10 +21,9 @@ pip install gcn-notice-parser gcn-kafka
 ```python
 from gcn_kafka import Consumer
 
-from gcn_parser import ParseError
-from gcn_parser import parse
-from gcn_parser import supported_topics
-
+from gcn_notice_parser import ParseError
+from gcn_notice_parser import parse
+from gcn_notice_parser import supported_topics
 
 consumer = Consumer(
     # fill blanks with your GCN credentials
@@ -54,9 +53,8 @@ This example listens for Fermi GBM final-position and ground-position notices an
 ```python
 from gcn_kafka import Consumer
 
-from gcn_parser import Topic
-from gcn_parser import parse
-
+from gcn_notice_parser import Topic
+from gcn_notice_parser import parse
 
 consumer = Consumer(
     # fill blanks with your GCN credentials
@@ -75,15 +73,15 @@ while True:
         print(f"Error radius: {notice.error_radius} deg")
 ```
 
-### Parse Notices on Disk
+### Mission-specific parsers
 
-Use a mission-specific parser when you already know the notice type and have the raw notice stored on disk.
+Use a mission-specific parser when you know the notice type in advance.
+This is useful when parsing a notice stored on disk.
 
 ```python
 from pathlib import Path
 
-from gcn_parser.fermi import parse_fermi_gbm_fin_pos
-
+from gcn_notice_parser.fermi import parse_fermi_gbm_fin_pos
 
 notice = parse_fermi_gbm_fin_pos(Path("fermi_gbm_fin_pos.xml").read_bytes())
 
@@ -92,11 +90,6 @@ print(f"Dec: {notice.dec} deg")
 print(f"Error radius: {notice.error_radius} deg")
 ```
 
-Parsed notices are Pydantic models. Access fields directly, or inspect the full parsed payload with:
-
-```python
-notice.model_dump()
-```
 
 ### Supported Topics
 
@@ -117,7 +110,7 @@ gcn.notices.svom.voevent.mxt
 gcn.notices.einstein_probe.wxt.alert
 ```
 
-Swift is not operational at the moment, support will be added as soon as it gets back to operations (🤞).
+More will come.
 In need of a specific parser? Consider sending a PR, or asking in the [discussion](https://github.com/peppedilillo/gcn-notice-parser/discussions) section.
 
 ## Documentation

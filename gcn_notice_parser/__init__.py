@@ -6,9 +6,9 @@ from . import svom
 from .exceptions import FieldParseError
 from .exceptions import ParseError
 from .exceptions import UnsupportedTopicError
+from .parse import Notice
 from .parse import parse
 from .parse import Topic
-from .parse import Notice
 
 
 def supported_topics() -> list[Topic]:

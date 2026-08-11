@@ -12,19 +12,19 @@ The exact GCN topics covered by the parsers are:
 
 ## Classes
 
-::: gcn_parser.svom.SvomEclairs
-::: gcn_parser.svom.SvomGrm
-::: gcn_parser.svom.SvomMxt
-::: gcn_parser.svom.SvomRetraction
-::: gcn_parser.svom.SvomPacket
+::: gcn_notice_parser.svom.SvomEclairs
+::: gcn_notice_parser.svom.SvomGrm
+::: gcn_notice_parser.svom.SvomMxt
+::: gcn_notice_parser.svom.SvomRetraction
+::: gcn_notice_parser.svom.SvomPacket
 
 ## Functions
 
-::: gcn_parser.svom.parse_svom_eclairs
-::: gcn_parser.svom.parse_svom_grm_trigger
-::: gcn_parser.svom.parse_svom_mxt
-::: gcn_parser.svom.parse_svom_retraction
-::: gcn_parser.svom.is_svom_retraction
+::: gcn_notice_parser.svom.parse_svom_eclairs
+::: gcn_notice_parser.svom.parse_svom_grm_trigger
+::: gcn_notice_parser.svom.parse_svom_mxt
+::: gcn_notice_parser.svom.parse_svom_retraction
+::: gcn_notice_parser.svom.is_svom_retraction
 
 ## References
 

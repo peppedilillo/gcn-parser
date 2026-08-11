@@ -2,14 +2,14 @@ from pathlib import Path
 
 import pytest
 
-from gcn_parser.ep import EinsteinProbeWXT
-from gcn_parser.exceptions import ParseError
-from gcn_parser.exceptions import UnsupportedTopicError
-from gcn_parser.parse import parse
-from gcn_parser.svom import is_svom_retraction
-from gcn_parser.svom import SvomEclairs
-from gcn_parser.svom import SvomRetraction
-from gcn_parser.topics import Topic
+from gcn_notice_parser.ep import EinsteinProbeWXT
+from gcn_notice_parser.exceptions import ParseError
+from gcn_notice_parser.exceptions import UnsupportedTopicError
+from gcn_notice_parser.parse import parse
+from gcn_notice_parser.svom import is_svom_retraction
+from gcn_notice_parser.svom import SvomEclairs
+from gcn_notice_parser.svom import SvomRetraction
+from gcn_notice_parser.topics import Topic
 
 
 class Message:

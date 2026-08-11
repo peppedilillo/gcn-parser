@@ -5,9 +5,9 @@ from xml.etree import ElementTree
 
 import pytest
 
-from gcn_parser.svom import parse_svom_mxt
-from gcn_parser.svom import SvomMxt
-from gcn_parser.svom import SvomPacket
+from gcn_notice_parser.svom import parse_svom_mxt
+from gcn_notice_parser.svom import SvomMxt
+from gcn_notice_parser.svom import SvomPacket
 from tests._datetime import assert_datetime_fields_timezone_aware
 from tests._datetime import utcify_datetimes
 

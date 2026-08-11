@@ -2,19 +2,19 @@
 
 ## Functions
 
-::: gcn_parser.parse.parse
-::: gcn_parser.supported_topics
+::: gcn_notice_parser.parse.parse
+::: gcn_notice_parser.supported_topics
 
 ## Types
 
-::: gcn_parser.Topic
-::: gcn_parser.Notice
+::: gcn_notice_parser.Topic
+::: gcn_notice_parser.Notice
 
 ## Exceptions
 
-::: gcn_parser.ParseError
-::: gcn_parser.FieldParseError
-::: gcn_parser.UnsupportedTopicError
+::: gcn_notice_parser.ParseError
+::: gcn_notice_parser.FieldParseError
+::: gcn_notice_parser.UnsupportedTopicError
 
 ## Mission References
 

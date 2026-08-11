@@ -5,11 +5,11 @@ Einstein Probe parsers cover WXT JSON notices from the
 
 ## Classes
 
-::: gcn_parser.ep.EinsteinProbeWXT
+::: gcn_notice_parser.ep.EinsteinProbeWXT
 
 ## Functions
 
-::: gcn_parser.ep.parse_einstein_probe_wxt
+::: gcn_notice_parser.ep.parse_einstein_probe_wxt
 
 ## References
 

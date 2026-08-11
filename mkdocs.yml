@@ -18,7 +18,7 @@ theme:
         name: Switch to dark mode
 watch:
   - README.md
-  - gcn_parser/
+  - gcn_notice_parser/
 plugins:
   - search
   - mkdocstrings:

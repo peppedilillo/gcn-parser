@@ -5,10 +5,10 @@ from xml.etree import ElementTree
 
 import pytest
 
-from gcn_parser.exceptions import ParseError
-from gcn_parser.svom import parse_svom_eclairs
-from gcn_parser.svom import SvomEclairs
-from gcn_parser.svom import SvomPacket
+from gcn_notice_parser.exceptions import ParseError
+from gcn_notice_parser.svom import parse_svom_eclairs
+from gcn_notice_parser.svom import SvomEclairs
+from gcn_notice_parser.svom import SvomPacket
 from tests._datetime import assert_datetime_fields_timezone_aware
 from tests._datetime import utcify_datetimes
 

@@ -3,8 +3,8 @@ from datetime import timezone
 from pathlib import Path
 from xml.etree import ElementTree
 
-from gcn_parser.svom import parse_svom_retraction
-from gcn_parser.svom import SvomRetraction
+from gcn_notice_parser.svom import parse_svom_retraction
+from gcn_notice_parser.svom import SvomRetraction
 from tests._datetime import assert_datetime_fields_timezone_aware
 
 FIXTURE_GROUPS = [

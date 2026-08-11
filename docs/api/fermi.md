@@ -13,25 +13,25 @@ Fermi parsers cover the main GBM and LAT topics:
 
 ## Classes
 
-::: gcn_parser.fermi.FermiGBMAlert
-::: gcn_parser.fermi.FermiGBMFinPos
-::: gcn_parser.fermi.FermiGBMFltPos
-::: gcn_parser.fermi.FermiGBMGndPos
-::: gcn_parser.fermi.FermiLATOffline
-::: gcn_parser.fermi.FermiLATPosDiag
-::: gcn_parser.fermi.FermiLATPosIni
-::: gcn_parser.fermi.FermiLATPosUpd
+::: gcn_notice_parser.fermi.FermiGBMAlert
+::: gcn_notice_parser.fermi.FermiGBMFinPos
+::: gcn_notice_parser.fermi.FermiGBMFltPos
+::: gcn_notice_parser.fermi.FermiGBMGndPos
+::: gcn_notice_parser.fermi.FermiLATOffline
+::: gcn_notice_parser.fermi.FermiLATPosDiag
+::: gcn_notice_parser.fermi.FermiLATPosIni
+::: gcn_notice_parser.fermi.FermiLATPosUpd
 
 ## Functions
 
-::: gcn_parser.fermi.parse_fermi_gbm_alert
-::: gcn_parser.fermi.parse_fermi_gbm_fin_pos
-::: gcn_parser.fermi.parse_fermi_gbm_flt_pos
-::: gcn_parser.fermi.parse_fermi_gbm_gnd_pos
-::: gcn_parser.fermi.parse_fermi_lat_offline
-::: gcn_parser.fermi.parse_fermi_lat_pos_diag
-::: gcn_parser.fermi.parse_fermi_lat_pos_ini
-::: gcn_parser.fermi.parse_fermi_lat_pos_upd
+::: gcn_notice_parser.fermi.parse_fermi_gbm_alert
+::: gcn_notice_parser.fermi.parse_fermi_gbm_fin_pos
+::: gcn_notice_parser.fermi.parse_fermi_gbm_flt_pos
+::: gcn_notice_parser.fermi.parse_fermi_gbm_gnd_pos
+::: gcn_notice_parser.fermi.parse_fermi_lat_offline
+::: gcn_notice_parser.fermi.parse_fermi_lat_pos_diag
+::: gcn_notice_parser.fermi.parse_fermi_lat_pos_ini
+::: gcn_notice_parser.fermi.parse_fermi_lat_pos_upd
 
 ## References
 

@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "gcn-notice-parser"
-version = "0.1.1"
+version = "0.2.0"
 description = "Parsers for the NASA GCN notices."
 keywords = ["astrophysics", "astronomy", "ssdc"]
 readme = "README.md"
@@ -33,7 +33,7 @@ Repository = "https://github.com/peppedilillo/gcn-notice-parser"
 Issues = "https://github.com/peppedilillo/gcn-notice-parser/issues"
 
 [tool.hatch.build.targets.wheel]
-packages = ["gcn_parser"]
+packages = ["gcn_notice_parser"]
 
 [dependency-groups]
 dev = [

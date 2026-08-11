@@ -5,8 +5,8 @@ from xml.etree import ElementTree
 
 import pytest
 
-from gcn_parser.svom import parse_svom_grm_trigger
-from gcn_parser.svom import SvomGrm
+from gcn_notice_parser.svom import parse_svom_grm_trigger
+from gcn_notice_parser.svom import SvomGrm
 from tests._datetime import assert_datetime_fields_timezone_aware
 from tests._datetime import utcify_datetimes
 

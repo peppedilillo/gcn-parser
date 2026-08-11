@@ -1,6 +1,6 @@
-from gcn_parser import SUPPORTED_TOPICS
-from gcn_parser import supported_topics
-from gcn_parser.topics import Topic
+from gcn_notice_parser import SUPPORTED_TOPICS
+from gcn_notice_parser import supported_topics
+from gcn_notice_parser.topics import Topic
 
 
 def test_topic_is_string_like():
